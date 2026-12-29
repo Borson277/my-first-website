@@ -1,0 +1,126 @@
+/* General website design */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    background-color: #164e8a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Main sections */
+
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+
+h1 {
+    font-size: 35px;
+}
+
+h2 {
+    color: #164e8a;
+}
+
+/* Profile picture */
+
+img {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+}
+
+/* Links */
+
+a {
+    color: #164e8a;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}
+
+/* Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #164e8a;
+    color: white;
+}
+
+/* Contact form */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+/* Button */
+
+button {
+    background-color: #164e8a;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0b315b;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #555;
+}
