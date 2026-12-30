@@ -5,105 +5,156 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>About Me - Borson</title>
+    <title>Borson | Developer Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Main heading -->
-    <header>
-        <h1>Welcome to My Website</h1>
-        <p>My Personal About Me Page</p>
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <h2 class="logo">BORSON</h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+
+    <header id="home">
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm Borson</h1>
+
+            <h3>Student | Beginner Web Developer</h3>
+
+            <p>
+                I'm learning HTML, CSS and web development.
+                My goal is to become a professional developer.
+            </p>
+
+            <a href="#projects" class="main-btn">
+                View My Projects
+            </a>
+
+        </div>
+
     </header>
 
-    <!-- About Me section -->
-    <section>
+
+    <!-- About Section -->
+
+    <section id="about">
+
         <h2>About Me</h2>
 
-        <p>
-            Hello! My name is Borson.
-            I am a student and I am learning
-            HTML, CSS and Web Development.
+        <div class="about-content">
+
+            <img src="E:\New Web project\WhatsApp Image 2023-08-17 at 19.00.26.jpg" alt="Borson's Profile Picture">
+
+            <p>
+                Hello! My name is Borson.
+                I'm a student who loves technology
+                and programming.
+
+                Currently, I'm learning HTML, CSS,
+                Git and GitHub to improve my
+                web development skills.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <p class="section-description">
+            Here are some projects I'm learning to build.
         </p>
 
-        <img src="E:\New Web project\WhatsApp Image 2023-08-17 at 19.00.26.jpg" alt="My Profile Photo" width="180">
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <h3>HTML Website</h3>
+
+                <p>
+                    My first website created using
+                    basic HTML elements.
+                </p>
+
+                <span>HTML</span>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>CSS Design</h3>
+
+                <p>
+                    A beautiful website design using
+                    professional CSS styling.
+                </p>
+
+                <span>HTML + CSS</span>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>GitHub Project</h3>
+
+                <p>
+                    Learning how to save and upload
+                    my projects using Git and GitHub.
+                </p>
+
+                <span>Git + GitHub</span>
+
+            </div>
+
+        </div>
+
     </section>
 
-    <!-- Education section -->
-    <section>
-        <h2>My Education</h2>
 
-        <p>I am currently studying and improving
-            my programming skills.</p>
-    </section>
+    <!-- Contact Section -->
 
-    <!-- Skills section -->
-    <section>
-        <h2>My Skills</h2>
+    <section id="contact">
 
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Git and GitHub</li>
-            <li>Programming</li>
-        </ul>
-    </section>
-
-    <!-- Learning schedule -->
-    <section>
-        <h2>My Learning Schedule</h2>
-
-        <table>
-            <tr>
-                <th>Day</th>
-                <th>Topic</th>
-                <th>Status</th>
-            </tr>
-
-            <tr>
-                <td>1</td>
-                <td>HTML Basics</td>
-                <td>Completed</td>
-            </tr>
-
-            <tr>
-                <td>2</td>
-                <td>HTML Elements</td>
-                <td>Learning</td>
-            </tr>
-
-            <tr>
-                <td>3</td>
-                <td>CSS Basics</td>
-                <td>Upcoming</td>
-            </tr>
-        </table>
-    </section>
-
-    <!-- Links -->
-    <section>
-        <h2>Find Me Online</h2>
-
-        <a href="https://github.com/Borson277" target="_blank">
-            My GitHub Profile
-        </a>
-    </section>
-
-    <!-- Contact form -->
-    <section>
         <h2>Contact Me</h2>
 
         <form id="contactForm">
 
-            <label for="name">Your Name:</label>
+            <label for="name">Your Name</label>
+
             <input type="text" id="name" placeholder="Enter your name" required>
 
-            <label for="email">Your Email:</label>
+            <label for="email">Your Email</label>
+
             <input type="email" id="email" placeholder="Enter your email" required>
 
-            <label for="message">Your Message:</label>
+            <label for="message">Message</label>
+
             <textarea id="message" placeholder="Write your message" required></textarea>
 
             <button type="submit">
@@ -111,22 +162,36 @@
             </button>
 
         </form>
+
     </section>
 
+
+    <!-- Footer -->
+
     <footer>
-        <p>© 2026 Borson. All Rights Reserved.</p>
+
+        <p>© 2026 Borson | My Personal Portfolio</p>
+
+        <a href="https://github.com/Borson277" target="_blank">
+            Visit My GitHub
+        </a>
+
     </footer>
 
+
     <script>
+
         document.getElementById("contactForm")
             .addEventListener("submit", function (event) {
 
                 event.preventDefault();
 
-                alert("Thank you! Your message form was submitted.");
+                alert("Thank you for contacting me!");
 
                 this.reset();
+
             });
+
     </script>
 
 </body>
